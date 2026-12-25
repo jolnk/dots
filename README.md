@@ -6,7 +6,9 @@ dotfiles.
 </br>
 </br>
 
-<img width="1680" height="1050" alt="Screenshot 2026-09-16 at 19 14 17" src="https://github.com/user-attachments/assets/823f1ae1-ceb8-4a67-ad1e-8a19415a4c1a" />
+
+<img width="1680" height="1050" alt="Screenshot 2026-12-25 at 18 08 39" src="https://github.com/user-attachments/assets/abcad3f2-b07d-4543-a4b0-751de1699eaf" />
+
 
 </br>
 </br>
